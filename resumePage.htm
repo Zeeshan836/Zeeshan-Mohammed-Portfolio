@@ -4,79 +4,89 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Zeeshan's Resume</title>
-        <link rel="stylesheet" href="css/styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="styles.css">
     </head>
-    <body>
-        <style>
-            table {
-                border-collapse: collapse;
-            }
-            td {
-                border-style:dotted; 
-            }
-        </style>
+    <body class="resume">
         <header>
-            <h1>Zeeshan Mohammed Haji</h1>
-            <!-- Contact information -->
-            <strong>zeeshan.haji2108@gmail.com &nbsp; | +1 (778)-985-8556 &nbsp; | Truro, Nova Scotia </strong> 
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-house"></i>Home</a></li>
+                    <li><a href="resumePage.htm" class="active"><i class="fa-solid fa-file-lines"></i>Resume</a></li>
+                    <li><a href="webAppS.htm"><i class="fa-solid fa-code"></i>Web Apps</a></li>
+                    <li><a href="otherSamp.htm"><i class="fa-solid fa-layer-group"></i>Other Samples</a></li>
+                </ul>
+            </nav>
         </header>
-        <section>
-            <br>
-            <h2>About Me</h2>
-            <p>
-                <em>Energetic and responsible freshman at NSCC with a strong passion for connecting with people. An ability to stay calm under pressure and communicate effectively, very excited to bring a positive attitude and strong work ethic to a professional team.</em>
-            </p>
-            <br>
-            <h2>Education</h2>
-            <p>
-                2026-2028<br>
-                <strong>Nova Scotia Community College</strong><br>
-                IT Web Programming
-                <br><br>
-                2028-2030<br>
-                <strong>Dalhousie University</strong><br>
-                Bachelor of Computer Science
-            </p>
-            <br>
-            <h2>Skills</h2>
-            <p>
-                &bullet; Python<br>
-                &bullet; Java<br>
-                &bullet; C++<br>
-                &bullet; HTML<br>
-                &bullet; Rust<br>
-                &bullet; AWS<br>
-                &bullet; Git/Github 
-            </p>
-            <br>
-            <h2>Work Experience</h2>
-            <p>
-                Jun 2026 - Jun 2028<br>
-                <strong>Web Developer</strong><br>
-                Microsoft, Vancouver BC
-                <br><br>
-                Jan 2023 - Jun 2026<br>
-                <strong>Junior Web Developer</strong><br>
-                Google, Toronto ON
-            </p>
-            
 
-            <h2>Other Interests</h2>
-            <table>
-                <tr>
-                    <td>Boxing</td>
-                </tr>
-                <tr>
-                    <td>Fitness</td>
-                </tr>
-                <tr>
-                    <td>Cooking</td>
-                </tr>
-                <tr>
-                    <td>Cycling</td>
-                </tr>
-            </table>
+        <main>
+            <div class="container">
+                <h1>Zeeshan Mohammed Haji</h1>
+                <!-- Contact information -->
+                <ul class="resume-contact">
+                    <li><i class="fa-solid fa-envelope"></i><a href="mailto:notZeeshan@gmail.com">notZeeshan@gmail.com</a></li>
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+17789858556">+1 (778)-985-8556</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i>Truro, Nova Scotia</li>
+                </ul>
 
-        </section>
+                <div class="resume-layout">
+                    <div class="resume-left">
+                        <img src="images/zeeshan-portrait.png" width="200" height="355" alt="Zeeshan">
+                        <section>
+                            <h2>Skills</h2>
+                            <ul class="tags"><li>Python</li><li>Java</li><li>C++</li><li>HTML</li><li>Rust</li><li>AWS</li><li>Git/Github</li></ul>
+                        </section>
+                        <section>
+                            <h2>Other Interests</h2>
+                            <ul class="tags"><li>Boxing</li><li>Fitness</li><li>Cooking</li><li>Cycling</li></ul>
+                        </section>
+                    </div>
+
+                    <div class="resume-right">
+                        <section>
+                            <h2>About Me</h2>
+                            <p class="about-me">Energetic and responsible freshman at NSCC with a strong passion for connecting with people. An ability to stay calm under pressure and communicate effectively, very excited to bring a positive attitude and strong work ethic to a professional team.</p>
+                        </section>
+                        <section>
+                            <h2>Education</h2>
+                            <div class="entry">
+                                <p class="date">2026-2028</p>
+                                <p class="title">Nova Scotia Community College</p>
+                                <p>IT Web Programming</p>
+                            </div>
+                            <div class="entry">
+                                <p class="date">2028-2030</p>
+                                <p class="title">Dalhousie University</p>
+                                <p>Bachelor of Computer Science</p>
+                            </div>
+                        </section>
+                        <section>
+                            <h2>Work Experience</h2>
+                            <div class="entry">
+                                <p class="date">Jun 2026 - Jun 2028</p>
+                                <p class="title">Web Developer</p>
+                                <p>Microsoft, Vancouver BC</p>
+                            </div>
+                            <div class="entry">
+                                <p class="date">Jan 2023 - Jun 2026</p>
+                                <p class="title">Junior Web Developer</p>
+                                <p>Google, Toronto ON</p>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="container">
+                <nav class="pager">
+                    <div class="pager-left"></div>
+                    <a class="home-link" href="index.html" title="Home"><i class="fa-solid fa-house"></i></a>
+                    <div class="pager-right"><a href="webAppS.htm">Web Apps <i class="fa-solid fa-arrow-right"></i></a></div>
+                </nav>
+                <p class="footer-info">&copy; 2026 Zeeshan Mohammed Haji | <a href="mailto:notZeeshan@gmail.com">notZeeshan@gmail.com</a> | <a href="tel:+17789858556">+1 (778)-985-8556</a></p>
+            </div>
+        </footer>
     </body>
 </html>
