@@ -4,5 +4,75 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Web App Samples</title>
-        <link rel="stylesheet" href="css/styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="styles.css">
     </head>
+    <body class="apps">
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-house"></i>Home</a></li>
+                    <li><a href="resumePage.htm"><i class="fa-solid fa-file-lines"></i>Resume</a></li>
+                    <li><a href="webAppS.htm" class="active"><i class="fa-solid fa-code"></i>Web Apps</a></li>
+                    <li><a href="otherSamp.htm"><i class="fa-solid fa-layer-group"></i>Other Samples</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="container">
+                <h1>Web App Samples</h1>
+                <p class="sample-intro">Six web apps I have designed and built, each with the tech stack behind it.</p>
+                <ul class="card-list">
+                    <li class="card">
+                        <h2>StudyDeck</h2>
+                        <p>A flashcard app for students. Create decks, flip through cards and flag the topics that need another review before an exam.</p>
+                        <p>Tech stack:</p>
+                        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>LocalStorage</li></ul>
+                    </li>
+                    <li class="card">
+                        <h2>Course Planner</h2>
+                        <p>A semester planner that puts classes, labs and due dates into one weekly grid so nothing slips by.</p>
+                        <p>Tech stack:</p>
+                        <ul class="tags"><li>HTML</li><li>CSS Grid</li><li>JavaScript</li></ul>
+                    </li>
+                    <li class="card">
+                        <h2>TemplateVault</h2>
+                        <p>A storefront for digital products with a responsive product grid, preview pages and a secure checkout link.</p>
+                        <p>Tech stack:</p>
+                        <ul class="tags"><li>HTML</li><li>CSS Flexbox</li><li>JavaScript</li><li>Gumroad</li></ul>
+                    </li>
+                    <li class="card">
+                        <h2>BudgetBuddy</h2>
+                        <p>An expense tracker built for student budgets. Log spending, group it by category and see where the month went.</p>
+                        <p>Tech stack:</p>
+                        <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>Chart.js</li></ul>
+                    </li>
+                    <li class="card">
+                        <h2>TuneShelf</h2>
+                        <p>A personal music library manager. Browse artists, albums and playlists backed by a normalized MySQL database.</p>
+                        <p>Tech stack:</p>
+                        <ul class="tags"><li>MySQL</li><li>Node.js</li><li>Express</li><li>HTML</li><li>CSS</li></ul>
+                    </li>
+                    <li class="card">
+                        <h2>IT Quotes Wall</h2>
+                        <p>A wall of quotes from tech legends, laid out with CSS Grid and fully responsive from phone to desktop.</p>
+                        <p>Tech stack:</p>
+                        <ul class="tags"><li>HTML</li><li>CSS Grid</li><li>Google Fonts</li></ul>
+                    </li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <div class="container">
+                <nav class="pager">
+                    <div class="pager-left"><a href="resumePage.htm"><i class="fa-solid fa-arrow-left"></i> Resume</a></div>
+                    <a class="home-link" href="index.html" title="Home"><i class="fa-solid fa-house"></i></a>
+                    <div class="pager-right"><a href="otherSamp.htm">Other Samples <i class="fa-solid fa-arrow-right"></i></a></div>
+                </nav>
+                <p class="footer-info">&copy; 2026 Zeeshan Mohammed Haji | <a href="mailto:notZeeshan@gmail.com">notZeeshan@gmail.com</a> | <a href="tel:+17789858556">+1 (778)-985-8556</a></p>
+            </div>
+        </footer>
+    </body>
+</html>
