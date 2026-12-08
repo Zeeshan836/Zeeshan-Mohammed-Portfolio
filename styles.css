@@ -142,6 +142,13 @@ nav i {
     color: #c8f31d;
 }
 
+.g-card img {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
 /* small rounded tags for tech stack, skills and interests */
 .g-tags {
     display: flex;
